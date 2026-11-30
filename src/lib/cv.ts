@@ -65,7 +65,7 @@ export const skills = [
   { k: 'Data', v: ['PostgreSQL', 'sqlx', 'Drizzle ORM', 'MySQL', 'MongoDB', 'Redis'] },
   { k: 'Frontend', v: ['React', 'Next.js', 'TanStack Query / Router / Start', 'Tailwind CSS', 'Radix UI', 'Leptos (WASM)', 'Vue', 'Svelte', 'Astro'] },
   { k: 'AI', v: ['LLM APIs (OpenAI, Claude)', 'Claude Agent SDK', 'MCP', 'LLM guardrails', 'ONNX models', 'LiveKit'] },
-  { k: 'Infrastructure', v: ['Linux servers', 'Docker / Compose', 'Podman', 'Ansible', 'Nix / NixOS', 'OpenTofu', 'GitHub Actions', 'GitHub Apps', 'Turborepo', 'Git'] },
+  { k: 'Infrastructure', v: ['AWS', 'Linux servers', 'Docker / Compose', 'Podman', 'Ansible', 'Nix / NixOS', 'OpenTofu', 'GitHub Actions', 'GitHub Apps', 'Turborepo', 'Git'] },
   { k: 'Observability & BI', v: ['OpenTelemetry', 'Elasticsearch', 'Grafana', 'Sentry', 'Metabase'] },
 ];
 
