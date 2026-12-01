@@ -15,7 +15,7 @@ export const RESUME_PDF_PLAIN = '/Ahmed-Yaseen-Resume-plain.pdf';
 export const DEFAULT_TITLE =
   'Ahmed Yaseen (Ghoul) · Linux Kernel Contributor in the Maldives · ghoul.dev';
 export const DEFAULT_DESCRIPTION =
-  'Maintainer of asusctl, community manager of the Open Gaming Collective and Linux kernel ' +
+  'Co-maintainer of asusctl, community manager of the Open Gaming Collective and Linux kernel ' +
   'contributor with patches in mainline. Lead Platform Engineer at OXIQA, building government ' +
   'platforms for the Maldives.';
 
@@ -29,7 +29,7 @@ export function personJsonLd(): object {
     alternateName: ['Ahmed Yaseen', 'Yaseen', 'Ghoul', 'Ghoul4500'],
     url: SITE.url,
     email: `mailto:${SITE.email}`,
-    jobTitle: ['Software Engineer', 'Linux Kernel Contributor', 'asusctl Maintainer', 'Community Manager'],
+    jobTitle: ['Software Engineer', 'Linux Kernel Contributor', 'asusctl Co-maintainer', 'Community Manager'],
     image: `${SITE.url}/og-image.png`,
     description: DEFAULT_DESCRIPTION,
     nationality: { '@type': 'Country', name: 'Maldives' },

@@ -3,7 +3,7 @@
 import { yearsInSoftware, yearsInTech } from './work';
 
 export const NAME = 'Ahmed Yaseen';
-export const HEADLINE = 'Software Engineer · Linux Kernel Contributor · asusctl Maintainer';
+export const HEADLINE = 'Software Engineer · Linux Kernel Contributor · asusctl Co-maintainer';
 export const LOCATION = 'Malé, Maldives (UTC+5) · open to remote';
 
 export const contact = [
@@ -19,7 +19,7 @@ export function summary(patches: number): Run[] {
   return [
     { t: `Software engineer with ${yearsInTech()} years in tech, ${yearsInSoftware()}+ of them in software development, building web platforms for government ministries, UNDP and the Maldives' #1 taxi app. ${patches} patches merged in the mainline ` },
     { t: 'Linux kernel', b: true },
-    { t: ' (C, USB HID and platform/x86 drivers), most backported to stable. Maintainer of ' },
+    { t: ' (C, USB HID and platform/x86 drivers), most backported to stable. Co-maintainer of ' },
     { t: 'asusctl', b: true },
     { t: ' (Rust) and community manager of the ' },
     { t: 'Open Gaming Collective', b: true },
@@ -37,7 +37,7 @@ export const roughly = (n: number) => `${Math.floor(n / 50) * 50}+`;
 export const asusctl = (stars: number) => ({
   name: 'asusctl',
   org: 'ASUS Linux',
-  role: 'Maintainer',
+  role: 'Co-maintainer',
   when: '2026 – Present',
   sub: 'ASUS Linux · Rust · systemd · D-Bus',
   text:
