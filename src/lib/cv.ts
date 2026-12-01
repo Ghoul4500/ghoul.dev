@@ -42,7 +42,7 @@ export const asusctl = (stars: number) => ({
   sub: 'ASUS Linux · Rust · systemd · D-Bus',
   text:
     `The daemon that controls fan curves, power limits, keyboard lighting and the AniMe Matrix display on ASUS ROG laptops under Linux. ` +
-    `${roughly(stars)} GitHub stars, preinstalled in Bazzite. I review contributions and handle the releases. ` +
+    `${roughly(stars)} GitHub stars. I review contributions and handle the releases. ` +
     'Added Scar 18 2025 support, rebuilt the AniMe Matrix image/GIF pipeline, fixed PPT power-tuning races.',
 });
 
